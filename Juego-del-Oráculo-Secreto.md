@@ -349,7 +349,7 @@
 </table>
 
 ## Como Participar
-1. Abre [https://app.phala.network/wallet](https://app.phala.network/wallet) . Si tu no tienes ```PHA Secretos``` por favor convierte algunos siguiendo [este tutorial](https://github.com/Phala-Network/phala-docs/wiki/Test-and-Claim)
+1. Abre [https://app.phala.network/wallet](https://app.phala.network/wallet) . Si tu no tienes ```PHA Secretos``` por favor convierte algunos siguiendo [este tutorial](https://github.com/Phala-community/phala-spanish-docs/wiki/Prueba-y-Reclama)
 2. Haz click en ```Secret Transfer```
 3. Copia y pega ```5Ejtt8ngn4v4pNANm7cbdeS7SMybrdsPruVKgfyMReoswcWK```  en la dirección de recepción.
 4. La cantidad que transfieres es el precio que tu predices. Cambia la unidad para transferirlos como ```milli PHA```
