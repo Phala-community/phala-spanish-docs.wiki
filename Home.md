@@ -6,7 +6,7 @@
 <p align="center">
     <a href="https://discord.gg/zzhfUjU">
         <img src="https://img.shields.io/discord/697726436211163147?label=Discord" /></a>
-    <a href="https://t.me/phalanetwork">
+    <a href="https://t.me/phalaspanish">
         <img src="https://img.shields.io/badge/Join-Telegram-blue" /></a>
     <a href="https://mp.weixin.qq.com/s/ck-yyS1y6TVlkAmLgcaxBg">
         <img src="https://img.shields.io/badge/Join-%E5%BE%AE%E4%BF%A1%E7%BE%A4-brightgreen" /></a>
